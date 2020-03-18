@@ -23,6 +23,7 @@ rsudp
     :target: https://scrutinizer-ci.com/g/raspishake/rsudp/build-status/master
 
 .. image:: https://scrutinizer-ci.com/g/raspishake/rsudp/badges/quality-score.png?b=master
+    :target: https://scrutinizer-ci.com/g/raspishake/rsudp/?branch=master
 
 .. |raspberryshake| raw:: html
 
