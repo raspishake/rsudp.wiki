@@ -1,0 +1,35 @@
+.. |github| raw:: html
+
+   <a href="https://github.com/raspishake/rsudp" target="_blank">GitHub repository</a>
+
+.. |docs| raw:: html
+
+   <a href="https://raspishake.github.io/rsudp/" target="_blank">Documentation</a>
+
+.. |tutorial| raw:: html
+
+   <a href="https://raspishake.github.io/rsudp/index.html#tutorial" target="_blank">Tutorial</a>
+
+.. |youtube| raw:: html
+
+   <a href="https://raspishake.github.io/rsudp/youtube.html" target="_blank">Video walkthroughs</a>
+
+.. |dev_guide| raw:: html
+
+   <a href="https://raspishake.github.io/rsudp/theory.html" target="_blank">Developer's guide</a>
+
+.. |mod_docs| raw:: html
+
+   <a href="https://raspishake.github.io/rsudp/#code-documentation" target="_blank">Module docs</a>
+
+- |github|
+
+- |docs|
+
+- |tutorial|
+
+- |youtube|
+
+- |dev_guide|
+
+- |mod_docs|
