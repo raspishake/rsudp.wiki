@@ -1,0 +1,101 @@
+.. image:: https://raw.githubusercontent.com/raspishake/rsudp/master/docs/_static/logo.png
+
+rsudp
+###############################
+
+| **Continuous sudden motion and visual monitoring of Raspberry Shake data**
+| *Written by Ian Nesbitt (@iannesbitt) and Richard Boaz (@ivor)*
+
+
+.. image:: https://img.shields.io/pypi/v/rsudp
+    :target: https://pypi.org/project/rsudp/
+
+.. image:: https://img.shields.io/pypi/dm/rsudp
+    :target: https://pypi.org/project/rsudp/
+
+.. image:: https://img.shields.io/github/license/raspishake/rsudp
+    :target: https://github.com/raspishake/rsudp/blob/master/LICENSE
+
+.. image:: https://img.shields.io/badge/docs-passing-brightgreen
+    :target: https://raspishake.github.io/rsudp/
+
+.. image:: https://scrutinizer-ci.com/g/raspishake/rsudp/badges/build.png?b=master
+    :target: https://scrutinizer-ci.com/g/raspishake/rsudp/build-status/master
+
+.. image:: https://scrutinizer-ci.com/g/raspishake/rsudp/badges/quality-score.png?b=master
+
+.. |raspberryshake| raw:: html
+
+   <a href="https://raspberryshake.org" target="_blank">Raspberry Shake S.A.</a>
+
+.. |github| raw:: html
+
+   <a href="https://github.com/raspishake/rsudp" target="_blank">here</a>
+
+.. |docs| raw:: html
+
+   <a href="https://raspishake.github.io/rsudp/" target="_blank">full documentation here</a>
+
+.. |tutorial_instructions| raw:: html
+
+   <a href="https://raspishake.github.io/rsudp/index.html#tutorial" target="_blank">tutorial instructions here</a>
+
+.. |youtube| raw:: html
+
+   <a href="https://raspishake.github.io/rsudp/youtube.html" target="_blank">video walkthroughs</a>
+
+.. |dev_guide| raw:: html
+
+   <a href="https://raspishake.github.io/rsudp/theory.html" target="_blank">developer's guide</a>
+
+.. |mod_docs| raw:: html
+
+   <a href="https://raspishake.github.io/rsudp/#code-documentation" target="_blank">module documentation</a>
+
+.. |telegram| raw:: html
+
+   <a href="https://telegram.org" target="_blank">Telegram</a>
+
+``rsudp`` is an open source program developed for the community by |raspberryshake|
+to actively monitor and plot UDP data cast output from Raspberry Shake instruments.
+The project's source repository is |github|.
+
+The project has |docs| as well as |tutorial_instructions|. Additionally, our documentation features |youtube|, a brief |dev_guide|, and |mod_docs|.
+
+`rsudp` contains nine main features:
+
+1. **Alarm** - an earthquake/sudden motion alert trigger, complete with a bandpass filter and stream deconvolution capabilities
+
+2. **AlertSound** - a thread that plays a MP3 audio file in the event of an alarm
+
+3. **Plot** - a live-plotting routine to display data as it arrives on the port, with an option to save plots some time after an alarm
+
+4. **Tweeter** - a thread that broadcasts a Twitter message when the alarm module is triggered, and optionally can tweet saved plots from the plot module
+
+5. **Telegrammer** - a thread similar to the Tweeter module that sends a |telegram| message when an alarm is triggered, which can also broadcast saved images
+
+6. **Writer** - a simple miniSEED writer
+
+7. **Forward** - forward a data cast to another IP/port destination
+
+8. **Custom** - run custom code when an ``ALARM`` message is received
+
+9. **Print** - a debugging tool to output raw data to the command line
+
+.. |run| raw:: html
+
+   <a href="https://github.com/raspishake/rsudp" target="_blank">instructions to install the software</a>
+
+.. |udp| raw:: html
+
+   <a href="https://manual.raspberryshake.org/udp.html#configuring-a-data-stream-the-easy-way" target="_blank">configure a UDP datacast</a>
+
+.. |start| raw:: html
+
+   <a href="https://raspishake.github.io/rsudp/running.html" target="_blank">start the software</a>
+
+
+``rsudp`` is written in Python but requires no coding knowledge to run. Simply follow the |run|, go to your Shake's web front end, |udp| to your computer's local IP address, |start| from the command line, and watch the data roll in.
+
+.. image:: https://raw.githubusercontent.com/raspishake/rsudp/master/docs/_static/4d-event.png
+*(Above) a plot of an earthquake on the four channels of a Raspberry Shake 4D (EHZ---the geophone channel, and EHE, EHN, and ENZ---the accelerometer east, north, and vertical channels).*
