@@ -62,7 +62,7 @@ The project's source repository is |github|.
 
 The project has |docs| as well as |tutorial_instructions|. Additionally, our documentation features |youtube|, a brief |dev_guide|, and |mod_docs|.
 
-`rsudp` contains nine main features:
+``rsudp`` contains nine main features:
 
 1. **Alarm** - an earthquake/sudden motion alert trigger, complete with a bandpass filter and stream deconvolution capabilities
 
