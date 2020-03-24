@@ -16,7 +16,7 @@ rsudp
 .. image:: https://img.shields.io/github/license/raspishake/rsudp
     :target: https://github.com/raspishake/rsudp/blob/master/LICENSE
 
-.. image:: https://img.shields.io/badge/docs-latest-brightgreen
+.. image:: https://img.shields.io/badge/docs-passed-brightgreen
     :target: https://raspishake.github.io/rsudp/
 
 .. image:: https://scrutinizer-ci.com/g/raspishake/rsudp/badges/build.png?b=master
